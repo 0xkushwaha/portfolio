@@ -1,12 +1,13 @@
 # Ayush Kushwaha | Portfolio
 
-ML/DL engineer portfolio with a WebGL background, built as a single static page.
+ML engineer portfolio, built as a single static page. The first screen is the summary for recruiters, next to a live three.js field: the sound wave of the name, which walks through each result and draws it. The palette (paper, ink, cobalt) matches Venlark. A pause button stops all motion, and visitors with reduced motion get a still page.
 
 **Live:** https://0xkushwaha.github.io/portfolio/
 
 ## Files
-- `index.html` : the whole site (HTML, CSS, JS in one file; Three.js loads from cdnjs, fonts from Google Fonts)
-- `resume.pdf` : downloadable resume
+- `index.html` : the whole site (HTML, CSS, JS in one file, three.js and Motion load from jsDelivr and the font from Google Fonts; without it, a flat wave shows)
+- `assets/` : Venlark screenshot and one SAR-to-optical result pair
+- `Ayush_resume.pdf` : downloadable resume
 - `og-image.png` : link preview image for LinkedIn, WhatsApp, X
 - `.nojekyll` : tells GitHub Pages to serve files as-is
 
@@ -29,7 +30,7 @@ Then visit http://localhost:8000.
 Every push to `main` redeploys automatically.
 
 ## Customise
-- **Resume:** replace `resume.pdf`, keep the same file name.
+- **Resume:** replace `Ayush_resume.pdf`, keep the same file name.
 - **Link preview:** after deploying, check it at https://www.opengraph.xyz.
 
 ## Shorter URL (optional)
